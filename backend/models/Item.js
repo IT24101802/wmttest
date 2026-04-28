@@ -12,6 +12,11 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Category is required"],
       trim: true,
     },
+    Colour: {
+      type: String,
+      required: [true, "Colour is required"],
+      trim: true,
+    },
     price: {
       type: Number,
       required: [true, "Price is required"],
